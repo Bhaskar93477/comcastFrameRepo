@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-18T12:36:27 IST" name="Default suite" finished-at="2026-02-18T12:37:41 IST" duration-ms="73655">
+    <groups>
+    </groups>
+    <test started-at="2026-02-18T12:36:27 IST" name="Default test" finished-at="2026-02-18T12:37:41 IST" duration-ms="73655">
+      <class name="PractiseTestng.AmazonTestfailureTestScreenshot">
+        <test-method is-config="true" signature="CreateBS()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:34:56 IST" name="CreateBS" finished-at="2026-02-18T12:36:27 IST" duration-ms="91687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateBS -->
+        <test-method is-config="true" signature="CreateBC()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:36:28 IST" name="CreateBC" finished-at="2026-02-18T12:37:41 IST" duration-ms="73359" status="FAIL">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[org.apache.poi.xssf.usermodel.XSSFWorkbookFactory not found - check if poi-ooxml-*.jar is on the classpath.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: org.apache.poi.xssf.usermodel.XSSFWorkbookFactory not found - check if poi-ooxml-*.jar is on the classpath.
+at org.apache.poi.ss.usermodel.WorkbookFactory.initFactory(WorkbookFactory.java:351)
+at org.apache.poi.ss.usermodel.WorkbookFactory.initXssf(WorkbookFactory.java:336)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:255)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:221)
+at com.comcast.crm.generic.fileutility.EXcelUtility.getdataFromExcel(EXcelUtility.java:15)
+at generic.baseutility.BaseClass.CreateBC(BaseClass.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateBC -->
+        <test-method is-config="true" signature="CreateBM()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:37:41 IST" name="CreateBM" finished-at="2026-02-18T12:37:41 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateBM -->
+        <test-method signature="createinvoice()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:37:41 IST" name="createinvoice" finished-at="2026-02-18T12:37:41 IST" duration-ms="0" status="SKIP">
+          <exception class="java.io.IOException">
+            <message>
+              <![CDATA[org.apache.poi.xssf.usermodel.XSSFWorkbookFactory not found - check if poi-ooxml-*.jar is on the classpath.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.IOException: org.apache.poi.xssf.usermodel.XSSFWorkbookFactory not found - check if poi-ooxml-*.jar is on the classpath.
+at org.apache.poi.ss.usermodel.WorkbookFactory.initFactory(WorkbookFactory.java:351)
+at org.apache.poi.ss.usermodel.WorkbookFactory.initXssf(WorkbookFactory.java:336)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:255)
+at org.apache.poi.ss.usermodel.WorkbookFactory.create(WorkbookFactory.java:221)
+at com.comcast.crm.generic.fileutility.EXcelUtility.getdataFromExcel(EXcelUtility.java:15)
+at generic.baseutility.BaseClass.CreateBC(BaseClass.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.IOException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createinvoice -->
+        <test-method is-config="true" signature="CreateAM()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:37:41 IST" name="CreateAM" finished-at="2026-02-18T12:37:41 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateAM -->
+        <test-method is-config="true" signature="CreateAC()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:37:41 IST" name="CreateAC" finished-at="2026-02-18T12:37:41 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateAC -->
+        <test-method is-config="true" signature="CreateAS()[pri:0, instance:PractiseTestng.AmazonTestfailureTestScreenshot@3214ee6]" started-at="2026-02-18T12:37:41 IST" name="CreateAS" finished-at="2026-02-18T12:46:53 IST" duration-ms="551828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateAS -->
+      </class> <!-- PractiseTestng.AmazonTestfailureTestScreenshot -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
